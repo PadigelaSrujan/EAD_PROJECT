@@ -1,0 +1,51 @@
+.goal-tabs { display: flex; gap: 12px; justify-content: center; margin-bottom: 40px; flex-wrap: wrap; }
+.goal-tab {
+  padding: 12px 28px; border-radius: var(--radius-full); border: 2px solid var(--border);
+  background: transparent; color: var(--text-secondary); cursor: pointer;
+  font-weight: 600; font-size: 0.95rem; transition: all 0.3s; display: flex; align-items: center; gap: 8px;
+}
+.goal-tab:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+.goal-tab.active { transform: translateY(-2px); box-shadow: var(--shadow-sm); }
+
+.meal-section { margin-bottom: 48px; }
+.meal-title { display: flex; align-items: center; gap: 10px; font-size: 1.5rem; margin-bottom: 24px; color: var(--accent); }
+.meal-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+
+.meal-card { padding: 0; overflow: hidden; transition: all 0.3s; }
+.meal-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-glow); }
+
+.meal-image-wrap { position: relative; width: 100%; height: 180px; overflow: hidden; }
+.meal-image { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+.meal-card:hover .meal-image { transform: scale(1.08); }
+.meal-cal-badge {
+  position: absolute; top: 12px; right: 12px;
+  background: rgba(0,0,0,0.7); backdrop-filter: blur(8px);
+  color: #fff; padding: 4px 12px; border-radius: var(--radius-full);
+  font-size: 0.8rem; font-weight: 700;
+}
+
+.meal-body { padding: 20px; }
+.meal-body h4 { font-size: 1.1rem; margin-bottom: 8px; }
+.meal-desc { color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 16px; line-height: 1.5; }
+
+.meal-macros { display: flex; gap: 8px; flex-wrap: wrap; }
+.macro-pill {
+  padding: 6px 12px; border-radius: var(--radius-full); font-size: 0.78rem; font-weight: 500;
+  display: flex; align-items: center; gap: 4px;
+}
+.macro-pill span { font-weight: 700; }
+.macro-pill.protein { background: rgba(239, 68, 68, 0.1); color: #ef4444; }
+.macro-pill.carbs { background: rgba(245, 158, 11, 0.1); color: #f59e0b; }
+.macro-pill.fat { background: rgba(59, 130, 246, 0.1); color: #3b82f6; }
+
+.foods-section { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 40px; }
+.foods-card h3 { margin-bottom: 16px; font-size: 1.1rem; }
+.food-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.food-tag { padding: 6px 14px; border-radius: var(--radius-full); font-size: 0.85rem; font-weight: 500; transition: transform 0.2s; }
+.food-tag:hover { transform: scale(1.05); }
+.food-tag.green { background: rgba(16,185,129,0.12); color: #10b981; }
+.food-tag.red { background: rgba(239,68,68,0.12); color: #ef4444; }
+
+@media (max-width: 768px) { .foods-section { grid-template-columns: 1fr; } .meal-grid { grid-template-columns: 1fr; } }
+
+.profile-goal-note { text-align: center; margin-bottom: 16px; }
